@@ -7,31 +7,17 @@
   <a href="README.vi.md">Tiếng Việt</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
-</p>
+<p align="center"><b>Work in progress. There is no download yet.</b></p>
 
 <p align="center"><img src="docs/screenshots/main.webp" alt="VPN Proxy Manager main window" width="900"></p>
 
 ---
 
-## Install
+## Status
 
-### Step 1 - Download
+The app is still being built and has not been released. There is no installer to download yet. This page will get a download link when the first version is ready.
 
-| Your machine | Download | Notes |
-|---|---|---|
-| Windows 10 / 11 (64-bit) | [`VPN-Proxy-Manager-setup.exe`](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe) | Installer |
-
-Nothing else to install. The app uses the WebView2 runtime that ships with Windows 10 and 11.
-
-### Step 2 - Install
-
-1. Open the downloaded **`VPN-Proxy-Manager-setup.exe`**.
-2. If **"Windows protected your PC"** (SmartScreen) appears, click **More info** then **Run anyway**.
-3. Let the installer finish, then launch **VPN Proxy Manager** from the **Start Menu**.
-
-No administrator rights and no virtual network adapter are needed.
+What follows describes how the app works in its current state.
 
 ## First run
 

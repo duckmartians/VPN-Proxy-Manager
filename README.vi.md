@@ -39,8 +39,6 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 | Cloudflare WARP | Qua công cụ `wgcf`. |
 | Máy chủ WireGuard tự dựng | File `.conf` của máy khách. |
 
-Chưa dùng được: file OpenVPN (`.ovpn`), NordVPN và ExpressVPN (không cho xuất WireGuard), AmneziaWG.
-
 ## Tính năng
 
 - **Nhiều proxy song song** - mỗi cấu hình có cổng SOCKS5 và HTTP riêng, cấp tự động.

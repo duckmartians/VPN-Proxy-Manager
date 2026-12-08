@@ -39,8 +39,6 @@ Any provider that exports a standard WireGuard `.conf` file works. The **?** but
 | Cloudflare WARP | Through the `wgcf` tool. |
 | Self-hosted WireGuard | Any client `.conf`. |
 
-Not supported: OpenVPN (`.ovpn`) files, NordVPN and ExpressVPN (no WireGuard export), AmneziaWG.
-
 ## Features
 
 - **Many proxies in parallel** - each config gets its own SOCKS5 and HTTP port, assigned automatically.

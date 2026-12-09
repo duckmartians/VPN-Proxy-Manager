@@ -13,6 +13,7 @@
 
 <p align="center">
   Made by <b>duckmartians</b> ·
+  <a href="https://duckspace.net/en/vpn-proxy-manager/">Product page</a> ·
   <a href="https://duckspace.net">duckspace.net</a> ·
   <a href="https://www.youtube.com/@duckmartians">YouTube</a> ·
   <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a>

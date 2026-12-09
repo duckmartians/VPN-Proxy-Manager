@@ -43,17 +43,20 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 |---|---|
 | Proton VPN | Đã chạy thử. Gói miễn phí tạo được cấu hình, mỗi lúc một kết nối. |
 | Mullvad, Surfshark, Windscribe, IVPN, AirVPN | Cấu hình WireGuard chuẩn. |
-| Cloudflare WARP | Đã chạy thử. Miễn phí, qua công cụ `wgcf`. IP đi ra vẫn thuộc quốc gia của bạn. |
+| Cloudflare WARP | Đã chạy thử. Miễn phí, không cần tài khoản: ứng dụng tự tạo proxy WARP chỉ với một lần bấm. IP đi ra vẫn thuộc quốc gia của bạn, và các proxy WARP thường dùng chung một IP đi ra. |
+| AmneziaWG (AmneziaVPN) | WireGuard có làm nhiễu, dùng cho mạng chặn WireGuard thường. |
 | Máy chủ WireGuard tự dựng | File `.conf` của máy khách. |
 
 ## Tính năng
 
-- **Nhiều proxy song song** - mỗi cấu hình có cổng SOCKS5 và HTTP riêng, cấp tự động.
-- **Thêm hàng loạt** - chọn hoặc kéo thả nhiều file vào bất kỳ chỗ nào trong cửa sổ, hoặc dán liền nhiều cấu hình, kèm nhãn tài khoản VPN và đăng nhập proxy dùng chung. Có thể bật ngay sau khi thêm.
+- **Nhiều proxy song song** - mỗi cấu hình có cổng SOCKS5 và HTTP riêng, cấp tự động. SOCKS5 chở được cả UDP.
+- **Cloudflare WARP miễn phí một chạm** - chưa mua VPN vẫn dùng được ngay.
+- **AmneziaWG** - cấu hình WireGuard làm nhiễu chạy chung với cấu hình thường.
+- **Thêm hàng loạt** - chọn hoặc kéo thả nhiều file (hoặc file .zip) vào bất kỳ chỗ nào trong cửa sổ, hoặc dán liền nhiều cấu hình, kèm nhãn tài khoản VPN và đăng nhập proxy dùng chung. Có thể bật ngay sau khi thêm.
 - **Thao tác hàng loạt** - đánh dấu nhiều dòng để bật, tắt, gán tài khoản, đặt mật khẩu, sao chép hoặc xoá cùng lúc. Giữ Shift khi bấm để chọn cả đoạn.
 - **Chặn cấu hình trùng** - file có khoá WireGuard đã được proxy khác dùng sẽ bị từ chối, vì hai proxy chung một khoá sẽ tranh nhau kết nối.
 - **Thay cấu hình** - đổi file `.conf` mới cho một proxy mà giữ nguyên tên, cổng và đăng nhập.
-- **Trạng thái trực tiếp** - IP đi ra, quốc gia, độ trễ của từng proxy, kiểm tra định kỳ.
+- **Trạng thái trực tiếp** - IP đi ra, quốc gia, độ trễ, tốc độ lưu lượng và lần bắt tay gần nhất của từng proxy. Kiểm tra cùng lúc mọi proxy đang chọn.
 - **Tự hồi phục** - proxy mất kết nối hoặc tiến trình bị tắt sẽ được khởi động lại.
 - **Sao chép và xuất** - sáu dạng chuỗi proxy, sao chép từng cái, tất cả, hoặc xuất ra file văn bản.
 - **Đăng nhập proxy** - tuỳ chọn tên đăng nhập và mật khẩu cho từng proxy, và tuỳ chọn chia sẻ proxy cho máy khác trong mạng LAN.
@@ -61,6 +64,8 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 - **An toàn mạng LAN** - khi mở proxy cho mạng LAN, proxy nào chưa có mật khẩu sẽ bị nêu ra kèm nút đặt mật khẩu nhanh.
 - **Gọn gàng** - khởi động cùng Windows và chạy ngầm ở khay, thu xuống khay hệ thống, mở lại thì bật lại các proxy đang chạy lần trước.
 - **10 ngôn ngữ** - Tiếng Việt, Anh, Trung giản thể, Nhật, Hàn, Tây Ban Nha, Bồ Đào Nha (Brazil), Nga, Pháp và Indonesia. Lần đầu mở là tiếng Anh, chọn ngôn ngữ khác trong Cài đặt thì được lưu lại.
+- **Sao lưu** - lưu mọi proxy vào một file có mật khẩu và khôi phục ở máy khác.
+- **Nhật ký an toàn** - khoá và mật khẩu được che trong nhật ký, gửi đi hỏi trợ giúp không lộ gì.
 - **Phím tắt** - Ctrl+F tìm, Ctrl+N thêm, Ctrl+A chọn hết, Delete xoá phần đang chọn, Esc bỏ chọn.
 - **Tự cập nhật** - kiểm tra bản mới trên GitHub, tải bộ cài và đối chiếu SHA-256 trước khi chạy.
 
@@ -79,7 +84,7 @@ Cấu hình WireGuard (gồm khoá riêng) và mật khẩu proxy được mã h
 | Trạng thái dừng ở **Đang kết nối** rồi chuyển **Mất kết nối** | Máy chủ VPN không phản hồi. Kiểm tra cấu hình còn hiệu lực trong trang tài khoản của nhà cung cấp, và gói chưa vượt số kết nối cho phép. |
 | **Cổng ... đang bị chương trình khác dùng** | Chương trình khác đang giữ cổng đó. Mở **Sửa** trong menu của dòng và chọn cổng khác. |
 | Một ứng dụng không đi qua proxy | Ứng dụng phải có ô cài đặt proxy. Ứng dụng không có thì cần công cụ như Proxifier. |
-| Game hoặc gọi thoại không chạy qua proxy | Proxy chỉ chuyển TCP. |
+| Game hoặc gọi thoại không chạy qua proxy | UDP chỉ đi qua cổng SOCKS5, và ứng dụng phải hỗ trợ SOCKS5 UDP. Cổng HTTP chỉ chở TCP. |
 
 ## Tác giả
 
@@ -91,4 +96,4 @@ Làm bởi **duckmartians**.
 
 ## Ghi công
 
-Đường hầm WireGuard chạy bằng [wireproxy](https://github.com/pufferffish/wireproxy) (giấy phép ISC), đi kèm ứng dụng.
+Đường hầm chạy bằng [awg-wireproxy](https://github.com/bropines/awg-wireproxy) (giấy phép ISC), bản nhánh của [wireproxy](https://github.com/windtf/wireproxy) (giấy phép ISC) có hỗ trợ AmneziaWG, đi kèm ứng dụng.

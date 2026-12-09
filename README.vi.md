@@ -60,6 +60,7 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 - **Lọc và sắp xếp** - lọc theo trạng thái và tài khoản VPN, sắp theo tên, trạng thái, IP đi ra hoặc độ trễ. Có cảnh báo khi một tài khoản chạy quá số kết nối gói cho phép (đặt riêng từng tài khoản hoặc dùng số chung).
 - **An toàn mạng LAN** - khi mở proxy cho mạng LAN, proxy nào chưa có mật khẩu sẽ bị nêu ra kèm nút đặt mật khẩu nhanh.
 - **Gọn gàng** - khởi động cùng Windows và chạy ngầm ở khay, thu xuống khay hệ thống, mở lại thì bật lại các proxy đang chạy lần trước.
+- **10 ngôn ngữ** - Tiếng Việt, Anh, Trung giản thể, Nhật, Hàn, Tây Ban Nha, Bồ Đào Nha (Brazil), Nga, Pháp và Indonesia. Lần đầu mở tự theo ngôn ngữ của máy, đổi trong Cài đặt.
 - **Phím tắt** - Ctrl+F tìm, Ctrl+N thêm, Ctrl+A chọn hết, Delete xoá phần đang chọn, Esc bỏ chọn.
 - **Tự cập nhật** - kiểm tra bản mới trên GitHub, tải bộ cài và đối chiếu SHA-256 trước khi chạy.
 

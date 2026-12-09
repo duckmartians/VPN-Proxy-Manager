@@ -60,7 +60,7 @@ Any provider that exports a standard WireGuard `.conf` file works. The **?** but
 - **Filters and sorting** - by status and by VPN account, sort by name, status, exit IP or latency. A warning appears when one account runs more connections than its plan allows (limit per account or shared).
 - **LAN safety** - when proxies are shared on the LAN, any proxy without a password is flagged with a one-click fix.
 - **Stays out of the way** - can start with Windows straight into the tray, minimises to the tray and brings back the proxies that were running last time.
-- **10 languages** - Vietnamese, English, Simplified Chinese, Japanese, Korean, Spanish, Portuguese (Brazil), Russian, French and Indonesian. Picks the system language on first run, change it in Settings.
+- **10 languages** - Vietnamese, English, Simplified Chinese, Japanese, Korean, Spanish, Portuguese (Brazil), Russian, French and Indonesian. Opens in English the first time; your choice in Settings is saved.
 - **Keyboard** - Ctrl+F search, Ctrl+N add, Ctrl+A select all, Delete removes the selection, Esc clears it.
 - **Updates itself** - checks GitHub for a new version, downloads the installer and verifies its SHA-256 before running it.
 

@@ -28,7 +28,7 @@ Phần dưới đây mô tả cách ứng dụng hoạt động ở trạng thá
 
 ## Lần chạy đầu
 
-1. Vào trang tài khoản của nhà cung cấp VPN, tạo **cấu hình WireGuard** và tải file `.conf` về. Mỗi máy chủ một file.
+1. Chưa có VPN thì bấm **Tạo proxy Cloudflare WARP miễn phí** là có proxy dùng ngay, bỏ qua bước 2. Có VPN thì vào trang tài khoản của nhà cung cấp, tạo **cấu hình WireGuard** và tải file `.conf` về, mỗi máy chủ một file.
 2. Trong ứng dụng, bấm **Thêm proxy**, chọn một hoặc nhiều file `.conf` (hoặc kéo thả, hoặc dán nội dung).
 3. Gạt công tắc ở dòng proxy. Khi trạng thái chuyển sang **Đang chạy**, IP đi ra và quốc gia sẽ hiện lên.
 4. Bấm vào ô cổng (**SOCKS5** hoặc **HTTP**) để sao chép địa chỉ proxy, rồi dán vào phần cài đặt proxy của ứng dụng bạn muốn cho đi qua VPN.
@@ -64,10 +64,25 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 - **An toàn mạng LAN** - khi mở proxy cho mạng LAN, proxy nào chưa có mật khẩu sẽ bị nêu ra kèm nút đặt mật khẩu nhanh.
 - **Gọn gàng** - khởi động cùng Windows và chạy ngầm ở khay, thu xuống khay hệ thống, mở lại thì bật lại các proxy đang chạy lần trước.
 - **10 ngôn ngữ** - Tiếng Việt, Anh, Trung giản thể, Nhật, Hàn, Tây Ban Nha, Bồ Đào Nha (Brazil), Nga, Pháp và Indonesia. Lần đầu mở là tiếng Anh, chọn ngôn ngữ khác trong Cài đặt thì được lưu lại.
+- **Đo tốc độ** - tải 10 MB qua proxy để biết tốc độ thật.
+- **Chọn tên miền đi qua VPN** - chỉ những tên miền đã chọn (kèm tên miền con) đi qua VPN, còn lại đi thẳng.
+- **Nối 2 VPN** - cho đường hầm của một proxy đi xuyên qua proxy khác, máy chủ VPN thứ hai chỉ thấy IP của VPN thứ nhất.
+- **API cục bộ** - công cụ tự động lấy danh sách proxy, bật hoặc tắt proxy qua `http://127.0.0.1` kèm mã truy cập.
 - **Sao lưu** - lưu mọi proxy vào một file có mật khẩu và khôi phục ở máy khác.
 - **Nhật ký an toàn** - khoá và mật khẩu được che trong nhật ký, gửi đi hỏi trợ giúp không lộ gì.
 - **Phím tắt** - Ctrl+F tìm, Ctrl+N thêm, Ctrl+A chọn hết, Delete xoá phần đang chọn, Esc bỏ chọn.
 - **Tự cập nhật** - kiểm tra bản mới trên GitHub, tải bộ cài và đối chiếu SHA-256 trước khi chạy.
+
+## API cục bộ
+
+Bật trong **Cài đặt**, rồi gửi mã truy cập hiện ở đó dạng `Authorization: Bearer <mã>` (hoặc `?token=<mã>`). API chỉ nghe ở `127.0.0.1` và từ chối yêu cầu đến từ trang web.
+
+| Yêu cầu | Kết quả |
+|---|---|
+| `GET /api/proxies` | Mọi proxy dạng JSON, có sẵn chuỗi `socks5` và `http` |
+| `GET /api/proxies.txt?format=socks-url` | Proxy đang chạy, mỗi dòng một proxy. Dạng: `socks-url`, `http-url`, `socks-plain`, `http-plain`, `socks-colon`, `http-colon`. Thêm `&status=all` để lấy cả proxy đang tắt |
+| `POST /api/proxies/<id>/start` | Bật một proxy |
+| `POST /api/proxies/<id>/stop` | Tắt một proxy |
 
 ## Nơi lưu dữ liệu
 
@@ -83,6 +98,7 @@ Cấu hình WireGuard (gồm khoá riêng) và mật khẩu proxy được mã h
 |---|---|
 | Trạng thái dừng ở **Đang kết nối** rồi chuyển **Mất kết nối** | Máy chủ VPN không phản hồi. Kiểm tra cấu hình còn hiệu lực trong trang tài khoản của nhà cung cấp, và gói chưa vượt số kết nối cho phép. |
 | **Cổng ... đang bị chương trình khác dùng** | Chương trình khác đang giữ cổng đó. Mở **Sửa** trong menu của dòng và chọn cổng khác. |
+| Proxy Cloudflare WARP báo **Mất kết nối** ngay sau khi mở lại ứng dụng | Cloudflare bỏ qua vài lần bắt tay đầu sau khi ứng dụng bị tắt đột ngột. Ứng dụng tự thử lại và thường nối được sau 2 đến 3 phút. Nếu vẫn không được, mở menu của dòng và chọn **Đăng ký lại thiết bị WARP**. |
 | Một ứng dụng không đi qua proxy | Ứng dụng phải có ô cài đặt proxy. Ứng dụng không có thì cần công cụ như Proxifier. |
 | Game hoặc gọi thoại không chạy qua proxy | UDP chỉ đi qua cổng SOCKS5, và ứng dụng phải hỗ trợ SOCKS5 UDP. Cổng HTTP chỉ chở TCP. |
 

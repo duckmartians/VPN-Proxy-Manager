@@ -43,17 +43,20 @@ Any provider that exports a standard WireGuard `.conf` file works. The **?** but
 |---|---|
 | Proton VPN | Tested. Free plan can create configs, one connection at a time. |
 | Mullvad, Surfshark, Windscribe, IVPN, AirVPN | Standard WireGuard configs. |
-| Cloudflare WARP | Tested. Free, through the `wgcf` tool. Exit IP stays in your own country. |
+| Cloudflare WARP | Tested. Free, no account: the app creates WARP proxies itself in one click. Exit IP stays in your own country, and WARP proxies usually share the same exit IP. |
+| AmneziaWG (AmneziaVPN) | WireGuard with obfuscation, for networks that block plain WireGuard. |
 | Self-hosted WireGuard | Any client `.conf`. |
 
 ## Features
 
-- **Many proxies in parallel** - each config gets its own SOCKS5 and HTTP port, assigned automatically.
-- **Bulk add** - select or drop many files anywhere on the window, or paste several configs at once, with a shared VPN account label and proxy login. Optionally start them right away.
+- **Many proxies in parallel** - each config gets its own SOCKS5 and HTTP port, assigned automatically. SOCKS5 carries UDP too.
+- **Free Cloudflare WARP in one click** - no VPN subscription needed to get started.
+- **AmneziaWG** - obfuscated WireGuard configs work alongside normal ones.
+- **Bulk add** - select or drop many files (or .zip archives) anywhere on the window, or paste several configs at once, with a shared VPN account label and proxy login. Optionally start them right away.
 - **Bulk actions** - tick several rows to start, stop, assign an account, set a login, copy or delete them together. Shift-click selects a range.
 - **Duplicate guard** - a config whose WireGuard key is already used by another proxy is refused, since two proxies on one key fight over the connection.
 - **Replace config** - swap in a new `.conf` for a proxy while keeping its name, ports and login.
-- **Live status** - exit IP, country and latency for each proxy, checked on a schedule.
+- **Live status** - exit IP, country, latency, live traffic speed and last handshake for each proxy. Check all selected proxies at once.
 - **Self-healing** - a proxy that loses its connection or whose process dies is restarted automatically.
 - **Copy and export** - six proxy string formats, copy one, copy all, or export to a text file.
 - **Proxy login** - optional username and password per proxy, and an option to share proxies with other machines on the LAN.
@@ -61,6 +64,8 @@ Any provider that exports a standard WireGuard `.conf` file works. The **?** but
 - **LAN safety** - when proxies are shared on the LAN, any proxy without a password is flagged with a one-click fix.
 - **Stays out of the way** - can start with Windows straight into the tray, minimises to the tray and brings back the proxies that were running last time.
 - **10 languages** - Vietnamese, English, Simplified Chinese, Japanese, Korean, Spanish, Portuguese (Brazil), Russian, French and Indonesian. Opens in English the first time; your choice in Settings is saved.
+- **Backup** - save every proxy to one password-protected file and restore it on another computer.
+- **Safe logs** - keys and passwords are hidden in the log, so it can be shared when asking for help.
 - **Keyboard** - Ctrl+F search, Ctrl+N add, Ctrl+A select all, Delete removes the selection, Esc clears it.
 - **Updates itself** - checks GitHub for a new version, downloads the installer and verifies its SHA-256 before running it.
 
@@ -79,7 +84,7 @@ WireGuard configs (including the private key) and proxy passwords are encrypted 
 | Status stays at **Đang kết nối** then turns to **Mất kết nối** | The VPN server did not answer. Check that the config is still valid in your provider's account page, or that the plan's connection limit is not exceeded. |
 | **Cổng ... đang bị chương trình khác dùng** | Another program holds that port. Open **Sửa** from the row menu and choose a different port. |
 | An app does not go through the proxy | The app must have a proxy setting. Apps without one need a tool such as Proxifier. |
-| Games or voice calls do not work through the proxy | The proxy carries TCP only. |
+| Games or voice calls do not work through the proxy | UDP only goes through the SOCKS5 port, and the app must support SOCKS5 UDP. The HTTP port carries TCP only. |
 
 ## Author
 
@@ -91,4 +96,4 @@ Made by **duckmartians**.
 
 ## Credits
 
-The WireGuard tunnel runs on [wireproxy](https://github.com/pufferffish/wireproxy) (ISC License), bundled with the app.
+The tunnel runs on [awg-wireproxy](https://github.com/bropines/awg-wireproxy) (ISC License), a fork of [wireproxy](https://github.com/windtf/wireproxy) (ISC License) with AmneziaWG support, bundled with the app.

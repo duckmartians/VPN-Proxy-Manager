@@ -36,7 +36,7 @@ Any provider that exports a standard WireGuard `.conf` file works. The **?** but
 |---|---|
 | Proton VPN | Tested. Free plan can create configs, one connection at a time. |
 | Mullvad, Surfshark, Windscribe, IVPN, AirVPN | Standard WireGuard configs. |
-| Cloudflare WARP | Through the `wgcf` tool. |
+| Cloudflare WARP | Tested. Free, through the `wgcf` tool. Exit IP stays in your own country. |
 | Self-hosted WireGuard | Any client `.conf`. |
 
 ## Features

@@ -36,7 +36,7 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 |---|---|
 | Proton VPN | Đã chạy thử. Gói miễn phí tạo được cấu hình, mỗi lúc một kết nối. |
 | Mullvad, Surfshark, Windscribe, IVPN, AirVPN | Cấu hình WireGuard chuẩn. |
-| Cloudflare WARP | Qua công cụ `wgcf`. |
+| Cloudflare WARP | Đã chạy thử. Miễn phí, qua công cụ `wgcf`. IP đi ra vẫn thuộc quốc gia của bạn. |
 | Máy chủ WireGuard tự dựng | File `.conf` của máy khách. |
 
 ## Tính năng

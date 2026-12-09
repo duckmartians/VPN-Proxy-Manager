@@ -28,8 +28,8 @@ What follows describes how the app works in its current state.
 
 ## First run
 
-1. In your VPN provider's account page, create a **WireGuard configuration** and download the `.conf` file. One file per server.
-2. In the app, click **Thêm proxy**, pick one or many `.conf` files (or drag them in, or paste the text).
+1. No VPN yet? Click **Create free Cloudflare WARP proxies** and skip step 2. Otherwise, in your VPN provider's account page, create a **WireGuard configuration** and download the `.conf` file, one file per server.
+2. In the app, click **Add proxy**, pick one or many `.conf` files (or drag them in, or paste the text).
 3. Flip the switch on a row. When the status turns to **Đang chạy**, the exit IP and country appear.
 4. Click a port chip (**SOCKS5** or **HTTP**) to copy the proxy address, then paste it into the proxy setting of the app you want to route through the VPN.
 
@@ -64,10 +64,25 @@ Any provider that exports a standard WireGuard `.conf` file works. The **?** but
 - **LAN safety** - when proxies are shared on the LAN, any proxy without a password is flagged with a one-click fix.
 - **Stays out of the way** - can start with Windows straight into the tray, minimises to the tray and brings back the proxies that were running last time.
 - **10 languages** - Vietnamese, English, Simplified Chinese, Japanese, Korean, Spanish, Portuguese (Brazil), Russian, French and Indonesian. Opens in English the first time; your choice in Settings is saved.
+- **Speed test** - download 10 MB through a proxy to see its real speed.
+- **Per-domain routing** - send only chosen domains (and their subdomains) through the VPN; everything else goes direct.
+- **VPN over VPN** - route one proxy's tunnel through another proxy, so the second VPN server only sees the first one's IP.
+- **Local API** - automation tools can list proxies and start or stop them over `http://127.0.0.1` with an access token.
 - **Backup** - save every proxy to one password-protected file and restore it on another computer.
 - **Safe logs** - keys and passwords are hidden in the log, so it can be shared when asking for help.
 - **Keyboard** - Ctrl+F search, Ctrl+N add, Ctrl+A select all, Delete removes the selection, Esc clears it.
 - **Updates itself** - checks GitHub for a new version, downloads the installer and verifies its SHA-256 before running it.
+
+## Local API
+
+Turn it on in **Settings**, then send the access token shown there as `Authorization: Bearer <token>` (or `?token=<token>`). The API listens on `127.0.0.1` only and refuses requests coming from web pages.
+
+| Request | Result |
+|---|---|
+| `GET /api/proxies` | All proxies as JSON, with ready-made `socks5` and `http` strings |
+| `GET /api/proxies.txt?format=socks-url` | Running proxies, one per line. Formats: `socks-url`, `http-url`, `socks-plain`, `http-plain`, `socks-colon`, `http-colon`. Add `&status=all` to include stopped ones |
+| `POST /api/proxies/<id>/start` | Start a proxy |
+| `POST /api/proxies/<id>/stop` | Stop a proxy |
 
 ## Where data is stored
 
@@ -83,6 +98,7 @@ WireGuard configs (including the private key) and proxy passwords are encrypted 
 |---|---|
 | Status stays at **Đang kết nối** then turns to **Mất kết nối** | The VPN server did not answer. Check that the config is still valid in your provider's account page, or that the plan's connection limit is not exceeded. |
 | **Cổng ... đang bị chương trình khác dùng** | Another program holds that port. Open **Sửa** from the row menu and choose a different port. |
+| A Cloudflare WARP proxy shows **Mất kết nối** right after reopening the app | Cloudflare ignores the first handshakes for a short while after the app was closed abruptly. The app retries by itself and usually reconnects within 2 to 3 minutes. If it still fails, open the row menu and choose **Re-register WARP device**. |
 | An app does not go through the proxy | The app must have a proxy setting. Apps without one need a tool such as Proxifier. |
 | Games or voice calls do not work through the proxy | UDP only goes through the SOCKS5 port, and the app must support SOCKS5 UDP. The HTTP port carries TCP only. |
 

@@ -9,6 +9,13 @@
 
 <p align="center"><b>Work in progress. There is no download yet.</b></p>
 
+<p align="center">
+  Made by <b>duckmartians</b> ·
+  <a href="https://duckspace.net">duckspace.net</a> ·
+  <a href="https://www.youtube.com/@duckmartians">YouTube</a> ·
+  <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a>
+</p>
+
 <p align="center"><img src="docs/screenshots/main.webp" alt="VPN Proxy Manager main window" width="900"></p>
 
 ---
@@ -42,13 +49,18 @@ Any provider that exports a standard WireGuard `.conf` file works. The **?** but
 ## Features
 
 - **Many proxies in parallel** - each config gets its own SOCKS5 and HTTP port, assigned automatically.
-- **Bulk add** - select or drop many files, or paste several configs at once, with a shared VPN account label and proxy login.
+- **Bulk add** - select or drop many files anywhere on the window, or paste several configs at once, with a shared VPN account label and proxy login. Optionally start them right away.
+- **Bulk actions** - tick several rows to start, stop, assign an account, set a login, copy or delete them together. Shift-click selects a range.
+- **Duplicate guard** - a config whose WireGuard key is already used by another proxy is refused, since two proxies on one key fight over the connection.
+- **Replace config** - swap in a new `.conf` for a proxy while keeping its name, ports and login.
 - **Live status** - exit IP, country and latency for each proxy, checked on a schedule.
 - **Self-healing** - a proxy that loses its connection or whose process dies is restarted automatically.
 - **Copy and export** - six proxy string formats, copy one, copy all, or export to a text file.
 - **Proxy login** - optional username and password per proxy, and an option to share proxies with other machines on the LAN.
-- **Filters** - by status and by VPN account, with a warning when one account runs more connections than its plan allows.
-- **Stays out of the way** - minimises to the system tray and brings back the proxies that were running last time.
+- **Filters and sorting** - by status and by VPN account, sort by name, status, exit IP or latency. A warning appears when one account runs more connections than its plan allows (limit per account or shared).
+- **LAN safety** - when proxies are shared on the LAN, any proxy without a password is flagged with a one-click fix.
+- **Stays out of the way** - can start with Windows straight into the tray, minimises to the tray and brings back the proxies that were running last time.
+- **Keyboard** - Ctrl+F search, Ctrl+N add, Ctrl+A select all, Delete removes the selection, Esc clears it.
 - **Updates itself** - checks GitHub for a new version, downloads the installer and verifies its SHA-256 before running it.
 
 ## Where data is stored
@@ -67,6 +79,14 @@ WireGuard configs (including the private key) and proxy passwords are encrypted 
 | **Cổng ... đang bị chương trình khác dùng** | Another program holds that port. Open **Sửa** from the row menu and choose a different port. |
 | An app does not go through the proxy | The app must have a proxy setting. Apps without one need a tool such as Proxifier. |
 | Games or voice calls do not work through the proxy | The proxy carries TCP only. |
+
+## Author
+
+Made by **duckmartians**.
+
+- Homepage: [duckspace.net](https://duckspace.net)
+- YouTube: [@duckmartians](https://www.youtube.com/@duckmartians)
+- Telegram: [join the group](https://t.me/+eXFkN4vi1Tg3Zjg9)
 
 ## Credits
 

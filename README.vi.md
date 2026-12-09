@@ -13,12 +13,13 @@
 
 <p align="center">
   Tác giả <b>duckmartians</b> ·
+  <a href="https://duckspace.net/vpn-proxy-manager/">Trang sản phẩm</a> ·
   <a href="https://duckspace.net">duckspace.net</a> ·
   <a href="https://www.youtube.com/@duckmartians">YouTube</a> ·
   <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a>
 </p>
 
-<p align="center"><img src="docs/screenshots/main.webp" alt="Cửa sổ chính của VPN Proxy Manager" width="900"></p>
+<p align="center"><img src="docs/screenshots/main.vi.webp" alt="Cửa sổ chính của VPN Proxy Manager" width="900"></p>
 
 ---
 

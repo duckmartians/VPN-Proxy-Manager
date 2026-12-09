@@ -9,6 +9,13 @@
 
 <p align="center"><b>Ứng dụng chưa hoàn thiện. Hiện chưa có bản tải về.</b></p>
 
+<p align="center">
+  Tác giả <b>duckmartians</b> ·
+  <a href="https://duckspace.net">duckspace.net</a> ·
+  <a href="https://www.youtube.com/@duckmartians">YouTube</a> ·
+  <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a>
+</p>
+
 <p align="center"><img src="docs/screenshots/main.webp" alt="Cửa sổ chính của VPN Proxy Manager" width="900"></p>
 
 ---
@@ -42,13 +49,18 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 ## Tính năng
 
 - **Nhiều proxy song song** - mỗi cấu hình có cổng SOCKS5 và HTTP riêng, cấp tự động.
-- **Thêm hàng loạt** - chọn hoặc kéo thả nhiều file, hoặc dán liền nhiều cấu hình, kèm nhãn tài khoản VPN và đăng nhập proxy dùng chung.
+- **Thêm hàng loạt** - chọn hoặc kéo thả nhiều file vào bất kỳ chỗ nào trong cửa sổ, hoặc dán liền nhiều cấu hình, kèm nhãn tài khoản VPN và đăng nhập proxy dùng chung. Có thể bật ngay sau khi thêm.
+- **Thao tác hàng loạt** - đánh dấu nhiều dòng để bật, tắt, gán tài khoản, đặt mật khẩu, sao chép hoặc xoá cùng lúc. Giữ Shift khi bấm để chọn cả đoạn.
+- **Chặn cấu hình trùng** - file có khoá WireGuard đã được proxy khác dùng sẽ bị từ chối, vì hai proxy chung một khoá sẽ tranh nhau kết nối.
+- **Thay cấu hình** - đổi file `.conf` mới cho một proxy mà giữ nguyên tên, cổng và đăng nhập.
 - **Trạng thái trực tiếp** - IP đi ra, quốc gia, độ trễ của từng proxy, kiểm tra định kỳ.
 - **Tự hồi phục** - proxy mất kết nối hoặc tiến trình bị tắt sẽ được khởi động lại.
 - **Sao chép và xuất** - sáu dạng chuỗi proxy, sao chép từng cái, tất cả, hoặc xuất ra file văn bản.
 - **Đăng nhập proxy** - tuỳ chọn tên đăng nhập và mật khẩu cho từng proxy, và tuỳ chọn chia sẻ proxy cho máy khác trong mạng LAN.
-- **Bộ lọc** - theo trạng thái và theo tài khoản VPN, có cảnh báo khi một tài khoản chạy quá số kết nối gói cho phép.
-- **Gọn gàng** - thu xuống khay hệ thống, mở lại thì bật lại các proxy đang chạy lần trước.
+- **Lọc và sắp xếp** - lọc theo trạng thái và tài khoản VPN, sắp theo tên, trạng thái, IP đi ra hoặc độ trễ. Có cảnh báo khi một tài khoản chạy quá số kết nối gói cho phép (đặt riêng từng tài khoản hoặc dùng số chung).
+- **An toàn mạng LAN** - khi mở proxy cho mạng LAN, proxy nào chưa có mật khẩu sẽ bị nêu ra kèm nút đặt mật khẩu nhanh.
+- **Gọn gàng** - khởi động cùng Windows và chạy ngầm ở khay, thu xuống khay hệ thống, mở lại thì bật lại các proxy đang chạy lần trước.
+- **Phím tắt** - Ctrl+F tìm, Ctrl+N thêm, Ctrl+A chọn hết, Delete xoá phần đang chọn, Esc bỏ chọn.
 - **Tự cập nhật** - kiểm tra bản mới trên GitHub, tải bộ cài và đối chiếu SHA-256 trước khi chạy.
 
 ## Nơi lưu dữ liệu
@@ -67,6 +79,14 @@ Cấu hình WireGuard (gồm khoá riêng) và mật khẩu proxy được mã h
 | **Cổng ... đang bị chương trình khác dùng** | Chương trình khác đang giữ cổng đó. Mở **Sửa** trong menu của dòng và chọn cổng khác. |
 | Một ứng dụng không đi qua proxy | Ứng dụng phải có ô cài đặt proxy. Ứng dụng không có thì cần công cụ như Proxifier. |
 | Game hoặc gọi thoại không chạy qua proxy | Proxy chỉ chuyển TCP. |
+
+## Tác giả
+
+Làm bởi **duckmartians**.
+
+- Trang chủ: [duckspace.net](https://duckspace.net)
+- YouTube: [@duckmartians](https://www.youtube.com/@duckmartians)
+- Telegram: [vào nhóm](https://t.me/+eXFkN4vi1Tg3Zjg9)
 
 ## Ghi công
 

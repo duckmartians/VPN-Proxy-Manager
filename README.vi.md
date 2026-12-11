@@ -1,6 +1,6 @@
 <h1 align="center">VPN Proxy Manager</h1>
 
-<p align="center"><b>Ứng dụng Windows biến cấu hình VPN WireGuard thành proxy SOCKS5 và HTTP trên máy. Chạy nhiều proxy cùng lúc, mỗi cái một cổng và một IP đi ra riêng, không đổi mạng của cả máy.</b></p>
+<p align="center"><b>Ứng dụng Windows và macOS biến cấu hình VPN WireGuard thành proxy SOCKS5 và HTTP trên máy. Chạy nhiều proxy cùng lúc, mỗi cái một cổng và một IP đi ra riêng, không đổi mạng của cả máy.</b></p>
 
 <p align="center">
   <a href="README.md">English</a> ·
@@ -9,6 +9,8 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-arm64.dmg"><img alt="Tải về cho Mac Apple Silicon" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-intel.dmg"><img alt="Tải về cho Mac Intel" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -25,11 +27,36 @@
 
 ## Cài đặt
 
+### Windows
+
 1. Tải **[VPN-Proxy-Manager-setup.exe](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe)** (Windows 10 hoặc 11, 64-bit). Bộ cài có chữ ký số của **DUCKMARTIANS**.
 2. Chạy bộ cài. Ứng dụng cài cho riêng tài khoản Windows của bạn, không cần quyền quản trị.
 3. Lần đầu ứng dụng mở bằng tiếng Anh. Vào **Settings** (Cài đặt) để chọn tiếng Việt và giao diện sáng hoặc tối.
 
-Ứng dụng tự kiểm tra bản mới trên GitHub và tự cập nhật.
+### macOS
+
+1. Tải đúng file cho máy Mac của bạn (cần macOS 11 Big Sur trở lên):
+   - Chip Apple Silicon (M1, M2, M3, M4...): **[VPN-Proxy-Manager-mac-arm64.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-arm64.dmg)**
+   - Chip Intel: **[VPN-Proxy-Manager-mac-intel.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-intel.dmg)**
+
+   Không chắc máy dùng chip gì? Bấm logo Apple ở góc trên trái > **Giới thiệu về máy Mac này** (About This Mac). Dòng "Chip: Apple M..." là Apple Silicon, dòng "Bộ xử lý: Intel" là Intel.
+2. Bấm đúp vào file `.dmg`. Trong cửa sổ hiện ra, kéo biểu tượng **VPN Proxy Manager** thả vào thư mục **Applications**. Xong thì bấm nút ⏏ cạnh ổ đĩa ở thanh bên Finder để tháo ổ.
+3. Mở **VPN Proxy Manager** trong thư mục Applications (hoặc Launchpad / Spotlight). Luôn mở từ Applications, đừng mở thẳng bên trong file `.dmg`.
+4. Lần đầu, macOS sẽ chặn vì ứng dụng chưa được Apple công chứng (notarize). Cho phép một lần:
+   - **macOS 15 Sequoia trở lên:** bấm **Xong** (Done) ở hộp cảnh báo, mở **Cài đặt hệ thống > Quyền riêng tư & Bảo mật** (System Settings > Privacy & Security), kéo xuống dòng báo về VPN Proxy Manager và bấm **Vẫn mở** (Open Anyway), rồi xác nhận bằng mật khẩu hoặc Touch ID.
+   - **macOS 14 Sonoma trở xuống:** trong Applications, bấm chuột phải (hoặc giữ Control rồi bấm) vào **VPN Proxy Manager**, chọn **Mở** (Open), rồi bấm **Mở** lần nữa.
+   - Nếu macOS báo ứng dụng **"bị hỏng và không thể mở"** (is damaged), mở **Terminal**, chạy lệnh dưới đây rồi mở lại ứng dụng:
+
+     ```bash
+     xattr -dr com.apple.quarantine "/Applications/VPN Proxy Manager.app"
+     ```
+5. Nếu macOS hỏi cho VPN Proxy Manager dùng khoá trong **Keychain** (Chuỗi khoá), bấm **Luôn cho phép** (Always Allow). Ứng dụng cất khoá mã hoá cấu hình của bạn ở đó.
+
+Trên Mac, ứng dụng nằm ở **thanh menu** (góc trên phải). Bấm đóng cửa sổ thì ứng dụng vẫn chạy ở đó; muốn thoát hẳn thì chọn Thoát từ biểu tượng trên thanh menu.
+
+### Cập nhật
+
+Ứng dụng tự kiểm tra bản mới trên GitHub và tự cập nhật. Trên Windows, ứng dụng chạy bộ cài mới; trên Mac, ứng dụng mở file `.dmg` mới để bạn kéo bản mới vào Applications (thay bản cũ).
 
 ## Lần chạy đầu
 
@@ -70,8 +97,8 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 - **Đăng nhập proxy** - tuỳ chọn tên đăng nhập và mật khẩu cho từng proxy (lưu được làm mặc định), và tuỳ chọn chia sẻ proxy cho máy khác trong mạng LAN.
 - **Lọc và sắp xếp** - lọc theo trạng thái và nhóm, sắp theo tên, trạng thái, IP đi ra hoặc độ trễ. Các dòng chỉ đổi chỗ khi bạn đổi cách sắp xếp, không nhảy khi số đo cập nhật.
 - **An toàn mạng LAN** - khi mở proxy cho mạng LAN, proxy nào chưa có mật khẩu sẽ bị nêu ra kèm nút đặt mật khẩu nhanh.
-- **Gọn gàng** - khởi động cùng Windows và chạy ngầm ở khay, thu xuống khay hệ thống, mở lại thì bật lại các proxy đang chạy lần trước.
-- **Sáng và tối** - mặc định theo Windows, hoặc chọn trong Cài đặt.
+- **Gọn gàng** - khởi động cùng Windows (hoặc khi đăng nhập Mac) và chạy ngầm ở khay / thanh menu, thu xuống đó, mở lại thì bật lại các proxy đang chạy lần trước.
+- **Sáng và tối** - mặc định theo hệ thống, hoặc chọn trong Cài đặt.
 - **Vừa màn hình** - cửa sổ mở ở cỡ hợp với màn hình (Full HD, 2K, 4K, màn siêu rộng) và trên đúng màn hình lần trước.
 - **10 ngôn ngữ** - Tiếng Việt, Anh, Trung giản thể, Nhật, Hàn, Tây Ban Nha, Bồ Đào Nha (Brazil), Nga, Pháp và Indonesia.
 - **Đo tốc độ** - tải 10 MB qua proxy để biết tốc độ thật.
@@ -86,9 +113,10 @@ Nhà cung cấp nào cho xuất file WireGuard `.conf` chuẩn đều dùng đư
 
 | Dữ liệu | Vị trí |
 |---|---|
-| Danh sách proxy và cài đặt | `%APPDATA%\com.vpnproxy.manager\data.json` |
+| Danh sách proxy và cài đặt (Windows) | `%APPDATA%\com.vpnproxy.manager\data.json` |
+| Danh sách proxy và cài đặt (macOS) | `~/Library/Application Support/com.vpnproxy.manager/data.json` |
 
-Cấu hình WireGuard (gồm khoá riêng) và mật khẩu proxy được mã hoá bằng DPAPI của Windows, nên chỉ tài khoản Windows của bạn trên máy này đọc được.
+Cấu hình WireGuard (gồm khoá riêng) và mật khẩu proxy được mã hoá. Trên Windows dùng DPAPI, chỉ tài khoản Windows của bạn trên máy này đọc được. Trên macOS dùng AES-256-GCM với khoá cất trong Keychain.
 
 ## Khắc phục sự cố
 
@@ -99,6 +127,7 @@ Cấu hình WireGuard (gồm khoá riêng) và mật khẩu proxy được mã h
 | **Cổng ... đang bị chương trình khác dùng** | Chương trình khác đang giữ cổng đó. Mở **Sửa** trong menu của dòng và chọn cổng khác. |
 | Proxy Cloudflare WARP báo **Mất kết nối** ngay sau khi mở lại ứng dụng | Cloudflare bỏ qua vài lần bắt tay đầu sau khi ứng dụng bị tắt đột ngột. Ứng dụng tự thử lại và thường nối được sau 2 đến 3 phút. Nếu vẫn không được, mở menu của dòng và chọn **Đăng ký lại thiết bị WARP**. |
 | Một ứng dụng không đi qua proxy | Ứng dụng phải có ô cài đặt proxy. Ứng dụng không có thì cần công cụ như Proxifier. |
+| macOS báo "không thể mở" hoặc "bị hỏng" | Ứng dụng chưa được Apple công chứng. Làm theo bước 4 phần cài macOS ở trên (Vẫn mở, hoặc lệnh `xattr`). |
 | Game hoặc gọi thoại không chạy qua proxy | UDP chỉ đi qua cổng SOCKS5, và ứng dụng phải hỗ trợ SOCKS5 UDP. Cổng HTTP chỉ chở TCP. |
 
 ## Tác giả

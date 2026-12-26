@@ -9,8 +9,8 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-arm64.dmg"><img alt="Download for Mac Apple Silicon" src="https://img.shields.io/badge/Download-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-intel.dmg"><img alt="Download for Mac Intel" src="https://img.shields.io/badge/Download-Mac%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/download/v1.0.0/VPN-Proxy-Manager-mac-arm64.dmg"><img alt="Download for Mac Apple Silicon" src="https://img.shields.io/badge/Download-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/download/v1.0.0/VPN-Proxy-Manager-mac-intel.dmg"><img alt="Download for Mac Intel" src="https://img.shields.io/badge/Download-Mac%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -36,8 +36,8 @@
 ### macOS
 
 1. Download the file for your Mac (macOS 11 Big Sur or later):
-   - Apple Silicon (M1, M2, M3, M4...): **[VPN-Proxy-Manager-mac-arm64.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-arm64.dmg)**
-   - Intel: **[VPN-Proxy-Manager-mac-intel.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-intel.dmg)**
+   - Apple Silicon (M1, M2, M3, M4...): **[VPN-Proxy-Manager-mac-arm64.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/download/v1.0.0/VPN-Proxy-Manager-mac-arm64.dmg)**
+   - Intel: **[VPN-Proxy-Manager-mac-intel.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/download/v1.0.0/VPN-Proxy-Manager-mac-intel.dmg)**
 
    Not sure which one? Open the Apple menu > **About This Mac**. "Chip: Apple M..." means Apple Silicon, "Processor: Intel" means Intel.
 2. Double-click the `.dmg` file. In the window that opens, drag **VPN Proxy Manager** onto the **Applications** folder. Then eject the disk (the ⏏ button next to it in the Finder sidebar).

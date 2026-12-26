@@ -23,6 +23,12 @@
 
 <p align="center"><img src="docs/screenshots/main.vi.webp" alt="Cửa sổ chính của VPN Proxy Manager" width="900"></p>
 
+<p align="center">
+  <img src="docs/screenshots/groups.vi.webp" alt="Nhóm và giới hạn" width="32%">
+  <img src="docs/screenshots/light.vi.webp" alt="Giao diện sáng" width="32%">
+  <img src="docs/screenshots/settings.vi.webp" alt="Cài đặt" width="32%">
+</p>
+
 ---
 
 ## Cài đặt

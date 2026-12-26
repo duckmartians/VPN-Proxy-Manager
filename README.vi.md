@@ -9,8 +9,8 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
-  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/download/v1.0.0/VPN-Proxy-Manager-mac-arm64.dmg"><img alt="Tải về cho Mac Apple Silicon" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/download/v1.0.0/VPN-Proxy-Manager-mac-intel.dmg"><img alt="Tải về cho Mac Intel" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-arm64.dmg"><img alt="Tải về cho Mac Apple Silicon" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-intel.dmg"><img alt="Tải về cho Mac Intel" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -36,8 +36,8 @@
 ### macOS
 
 1. Tải đúng file cho máy Mac của bạn (cần macOS 11 Big Sur trở lên):
-   - Chip Apple Silicon (M1, M2, M3, M4...): **[VPN-Proxy-Manager-mac-arm64.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/download/v1.0.0/VPN-Proxy-Manager-mac-arm64.dmg)**
-   - Chip Intel: **[VPN-Proxy-Manager-mac-intel.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/download/v1.0.0/VPN-Proxy-Manager-mac-intel.dmg)**
+   - Chip Apple Silicon (M1, M2, M3, M4...): **[VPN-Proxy-Manager-mac-arm64.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-arm64.dmg)**
+   - Chip Intel: **[VPN-Proxy-Manager-mac-intel.dmg](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-intel.dmg)**
 
    Không chắc máy dùng chip gì? Bấm logo Apple ở góc trên trái > **Giới thiệu về máy Mac này** (About This Mac). Dòng "Chip: Apple M..." là Apple Silicon, dòng "Bộ xử lý: Intel" là Intel.
 2. Bấm đúp vào file `.dmg`. Trong cửa sổ hiện ra, kéo biểu tượng **VPN Proxy Manager** thả vào thư mục **Applications**. Xong thì bấm nút ⏏ cạnh ổ đĩa ở thanh bên Finder để tháo ổ.

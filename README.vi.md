@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>
+  <a href="https://apps.microsoft.com/detail/XPDL3R9QLRCS3Z"><img alt="Tải về từ Microsoft Store" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Microsoft%20Store-0067B8?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
   <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-arm64.dmg"><img alt="Tải về cho Mac Apple Silicon" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
   <a href="https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-mac-intel.dmg"><img alt="Tải về cho Mac Intel" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
@@ -35,7 +36,7 @@
 
 ### Windows
 
-1. Tải **[VPN-Proxy-Manager-setup.exe](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe)** (Windows 10 hoặc 11, 64-bit). Bộ cài có chữ ký số của **DUCKMARTIANS**.
+1. Tải **[VPN-Proxy-Manager-setup.exe](https://github.com/duckmartians/VPN-Proxy-Manager/releases/latest/download/VPN-Proxy-Manager-setup.exe)** (Windows 10 hoặc 11, 64-bit). Bộ cài có chữ ký số của **DUCKMARTIANS**. Hoặc cài từ **[Microsoft Store](https://apps.microsoft.com/detail/XPDL3R9QLRCS3Z)**.
 2. Chạy bộ cài. Ứng dụng cài cho riêng tài khoản Windows của bạn, không cần quyền quản trị.
 3. Lần đầu ứng dụng mở bằng tiếng Anh. Vào **Settings** (Cài đặt) để chọn tiếng Việt và giao diện sáng hoặc tối.
 

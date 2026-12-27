@@ -22,11 +22,17 @@
   <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a>
 </p>
 
-<p align="center"><img src="docs/screenshots/main.webp" alt="VPN Proxy Manager main window" width="900"></p>
+<p align="center"><img src="docs/screenshots/cover.webp" alt="Every app takes its own exit" width="900"></p>
 
 <p align="center">
+  <img src="docs/screenshots/main.webp" alt="Main window" width="32%">
   <img src="docs/screenshots/groups.webp" alt="Groups and limits" width="32%">
-  <img src="docs/screenshots/light.webp" alt="Light theme" width="32%">
+  <img src="docs/screenshots/add.webp" alt="Adding .conf files" width="32%">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/menu.webp" alt="Menu of one proxy" width="32%">
+  <img src="docs/screenshots/light.webp" alt="Light and dark themes" width="32%">
   <img src="docs/screenshots/settings.webp" alt="Settings" width="32%">
 </p>
 

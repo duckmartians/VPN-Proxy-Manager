@@ -22,11 +22,17 @@
   <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a>
 </p>
 
-<p align="center"><img src="docs/screenshots/main.vi.webp" alt="Cửa sổ chính của VPN Proxy Manager" width="900"></p>
+<p align="center"><img src="docs/screenshots/cover.vi.webp" alt="Mỗi ứng dụng một lối ra" width="900"></p>
 
 <p align="center">
+  <img src="docs/screenshots/main.vi.webp" alt="Cửa sổ chính" width="32%">
   <img src="docs/screenshots/groups.vi.webp" alt="Nhóm và giới hạn" width="32%">
-  <img src="docs/screenshots/light.vi.webp" alt="Giao diện sáng" width="32%">
+  <img src="docs/screenshots/add.vi.webp" alt="Thêm tệp .conf" width="32%">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/menu.vi.webp" alt="Trình đơn của một proxy" width="32%">
+  <img src="docs/screenshots/light.vi.webp" alt="Giao diện sáng và tối" width="32%">
   <img src="docs/screenshots/settings.vi.webp" alt="Cài đặt" width="32%">
 </p>
 
